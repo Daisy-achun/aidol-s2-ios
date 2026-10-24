@@ -1,0 +1,13 @@
+reference/
+uploads/
+.DS_Store
+DerivedData/
+.swiftpm/
+.build/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+.idea/
+.aidol-shots-v6/
+*.xccheckout
+*.xcscmblueprint
